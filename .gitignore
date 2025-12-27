@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs folder (optional: only commit sample logs)
+logs/
+
+# Docker image layers and container data
+*.env
+*.log
+
+# OS files
+.DS_Store
+
